@@ -1,0 +1,22 @@
+@media (max-width: 992px){
+
+}
+@media (max-width: 768px) {
+}  
+@media (max-width: 480px) {
+header img{
+    width: 100%;
+    height: 50vh;
+}
+.workshop-one img{
+    width: 100%;
+    height: 50vh;
+}
+
+.workshop-one-content{
+    width: 50vh;
+}
+footer{
+    font-size: 13px;
+}
+}

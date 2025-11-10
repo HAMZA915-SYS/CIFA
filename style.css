@@ -1,0 +1,95 @@
+
+header img{
+    width: 100%;
+    height: 80vh;
+
+}
+.header-content {
+    margin-top: 100px;
+    text-align: center;
+}
+.header-content h2{
+    font-weight: 700;
+    color: #222B56;
+}
+.header-content p{
+    font-weight: 700;
+    color: #707070;
+
+
+}
+.workshop-one{
+    margin-top: 100px;
+}
+.workshop-one img{
+    width: 100%;
+    height: 100vh;
+    
+}
+.workshopone-content h1,h2
+{
+color: #222B56;
+}
+.workshopone-content p{
+    color: #707070;
+    text-align: justify;
+}
+.workshopone-content h1{
+    font-weight: 700;
+}
+.datetime-main{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+    
+}
+.date-time-content p{
+    text-align: justify;
+    color: #707070;
+}
+.datetime-main  > div:first-child{
+    font-weight: 700;
+
+}
+.dattime-btn{
+    background-color: #222B56;
+    color: white;
+    border: 2px solid #222B56;
+    padding: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+
+    font-weight: 500;
+    font-size: 13px
+
+;
+}
+.dattime-btn:hover{
+    background-color: transparent;
+     color: #222B56;
+border: 2px solid #222B56;
+transition: all 0.3s ease-out;
+
+    }
+    .workshop2-list li{
+        text-align: justify;
+        color: #707070;
+        list-style: none;
+;
+    }
+    .arrow{
+        position: relative;
+        right: 20px;
+        font-size: 20px;
+        font-weight: 700;
+        bottom: 5px;
+    }
+    footer{
+        border-top: 1px solid #707070;
+        margin-top: 100px;
+    }
+    footer p{
+        color: #707070;
+        text-align: center;
+        margin-top: 20px;
+    }
